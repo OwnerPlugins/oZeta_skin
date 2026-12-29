@@ -35,13 +35,13 @@ msgid "Edit"
 msgstr "Redaktirläň"
 
 msgid "Feels like %s"
-msgstr "% S ýaly duýulýar"
+msgstr "%s ýaly duýulýar"
 
 msgid "Getting weather information..."
 msgstr "Howa barada maglumat almak ..."
 
 msgid "Humidity: %s %%"
-msgstr "Çyglylyk:% s %%"
+msgstr "Çyglylyk:%s %%"
 
 msgid "Location code"
 msgstr "Locationerleşiş kody"
@@ -53,10 +53,10 @@ msgid "OK"
 msgstr "Bolýar"
 
 msgid "Observation point: %s"
-msgstr "Gözegçilik nokady:% s"
+msgstr "Gözegçilik nokady:%s"
 
 msgid "Observation time: %s"
-msgstr "Gözegçilik wagty:% s"
+msgstr "Gözegçilik wagty:%s"
 
 msgid "Please enter a valid city name."
 msgstr "Dogry şäher adyny giriziň."

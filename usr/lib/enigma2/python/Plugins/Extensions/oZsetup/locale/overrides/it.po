@@ -1,0 +1,20 @@
+# Reviewed translations for "it": applied at every run of update_translations.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "Console"
+msgstr "Console"
+
+msgid "Del Line"
+msgstr "Elimina linea"
+
+msgid "Exit"
+msgstr "Esci"
+
+msgid "Ins Line"
+msgstr "Inserisci linea"
+
+msgid "Restart"
+msgstr "Riavvia"

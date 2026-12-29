@@ -41,7 +41,7 @@ msgid "Getting weather information..."
 msgstr "د هوا معلومات ترلاسه کول ..."
 
 msgid "Humidity: %s %%"
-msgstr "رطوبت: %s %"
+msgstr ""
 
 msgid "Location code"
 msgstr "د ځای کوډ"

@@ -24,7 +24,7 @@ msgid "Back"
 msgstr "Indietro"
 
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 msgid "City"
 msgstr "Città"
