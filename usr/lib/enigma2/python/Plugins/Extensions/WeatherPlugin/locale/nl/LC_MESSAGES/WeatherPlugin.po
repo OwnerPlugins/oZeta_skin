@@ -21,7 +21,7 @@ msgid "Add"
 msgstr "Toevoegen"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Cancel"
 msgstr "Annuleren"

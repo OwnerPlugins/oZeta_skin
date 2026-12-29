@@ -24,7 +24,7 @@ msgid "Back"
 msgstr "Zurück"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "City"
 msgstr "Stadt"

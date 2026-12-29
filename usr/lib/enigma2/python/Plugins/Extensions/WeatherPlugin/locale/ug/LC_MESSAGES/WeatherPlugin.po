@@ -35,13 +35,13 @@ msgid "Edit"
 msgstr "تەھرىر"
 
 msgid "Feels like %s"
-msgstr "% S غا ئوخشايدۇ"
+msgstr "%s غا ئوخشايدۇ"
 
 msgid "Getting weather information..."
 msgstr "ھاۋارايى ئۇچۇرىغا ئېرىشىش ..."
 
 msgid "Humidity: %s %%"
-msgstr "نەملىك:% s %%"
+msgstr "نەملىك:%s %%"
 
 msgid "Location code"
 msgstr "ئورۇن كودى"
@@ -53,10 +53,10 @@ msgid "OK"
 msgstr "ماقۇل"
 
 msgid "Observation point: %s"
-msgstr "كۆزىتىش نۇقتىسى:% s"
+msgstr "كۆزىتىش نۇقتىسى:%s"
 
 msgid "Observation time: %s"
-msgstr "كۆزىتىش ۋاقتى:% s"
+msgstr "كۆزىتىش ۋاقتى:%s"
 
 msgid "Please enter a valid city name."
 msgstr "ئىناۋەتلىك شەھەر نامىنى كىرگۈزۈڭ."

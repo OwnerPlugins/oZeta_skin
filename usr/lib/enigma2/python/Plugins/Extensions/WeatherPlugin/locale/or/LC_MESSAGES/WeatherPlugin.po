@@ -35,13 +35,13 @@ msgid "Edit"
 msgstr "ସଂପାଦନା କରନ୍ତୁ |"
 
 msgid "Feels like %s"
-msgstr "% S ପରି ଅନୁଭବ କରେ |"
+msgstr "%s ପରି ଅନୁଭବ କରେ |"
 
 msgid "Getting weather information..."
 msgstr "ପାଣିପାଗ ସୂଚନା ପାଇବା ..."
 
 msgid "Humidity: %s %%"
-msgstr "ଆର୍ଦ୍ରତା:% s %%"
+msgstr "ଆର୍ଦ୍ରତା:%s %%"
 
 msgid "Location code"
 msgstr "ଅବସ୍ଥାନ କୋଡ୍"
@@ -53,10 +53,10 @@ msgid "OK"
 msgstr "ଠିକ ଅଛି |"
 
 msgid "Observation point: %s"
-msgstr "ପର୍ଯ୍ୟବେକ୍ଷଣ ବିନ୍ଦୁ:% s"
+msgstr "ପର୍ଯ୍ୟବେକ୍ଷଣ ବିନ୍ଦୁ:%s"
 
 msgid "Observation time: %s"
-msgstr "ପର୍ଯ୍ୟବେକ୍ଷଣ ସମୟ:% s"
+msgstr "ପର୍ଯ୍ୟବେକ୍ଷଣ ସମୟ:%s"
 
 msgid "Please enter a valid city name."
 msgstr "ଦୟାକରି ଏକ ବ city ଧ ସହର ନାମ ପ୍ରବେଶ କରନ୍ତୁ |"

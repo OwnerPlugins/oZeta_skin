@@ -21,7 +21,7 @@ msgid "Add"
 msgstr "Ajouter"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Cancel"
 msgstr "Annuler"

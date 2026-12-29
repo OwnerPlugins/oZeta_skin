@@ -36,13 +36,13 @@ msgid "Edit"
 msgstr "Уреди"
 
 msgid "Feels like %s"
-msgstr "Осећа се као %с"
+msgstr "Осећа се као %s"
 
 msgid "Getting weather information..."
 msgstr "Добијање информација о времену..."
 
 msgid "Humidity: %s %%"
-msgstr "Влажност: %с %%"
+msgstr "Влажност: %s %%"
 
 msgid "Location code"
 msgstr "Шифра локације"
@@ -54,10 +54,10 @@ msgid "OK"
 msgstr "ОК"
 
 msgid "Observation point: %s"
-msgstr "Тачка посматрања: %с"
+msgstr "Тачка посматрања: %s"
 
 msgid "Observation time: %s"
-msgstr "Време посматрања: %с"
+msgstr "Време посматрања: %s"
 
 msgid "Please enter a valid city name."
 msgstr "Унесите важећи назив града."
